@@ -1,0 +1,19 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+body {
+  margin: 0%;
+  padding: 0%;
+}
+#Unordered{
+    color: whitesmoke;
+    list-style: none;
+    background-color: rgba(0, 0, 0, 0.767);
+    display: flex;
+    gap:50px;
+    margin: 10px;
+}
+.Content{
+    font-size: large;
+}
