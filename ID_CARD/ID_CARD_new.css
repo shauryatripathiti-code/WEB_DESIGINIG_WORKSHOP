@@ -1,0 +1,33 @@
+*{
+    margin:0%;
+    padding: 0%;
+}
+body{
+    margin: 0%;
+    padding: 0%;
+}
+.logo{
+    display: flex;
+    justify-content: center;
+}
+.image{
+    display: flex;
+    justify-content: center;
+    height: 200px;
+}
+.basic_info{
+    text-align: center;
+}
+.line{
+    display: flex;
+    justify-content: center;
+}
+.line hr{
+    width: 180px;
+    border:none;
+    border-top:3px solid #141414;
+}
+.college_info{
+    display: flex;
+    justify-content: center;
+}
