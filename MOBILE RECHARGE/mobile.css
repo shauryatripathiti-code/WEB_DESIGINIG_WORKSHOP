@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f4f9;
+  padding: 40px 20px;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch; 
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Individual Plan Card */
+.card {
+  flex: 1; 
+  display: flex;
+  flex-direction: column; 
+  background-color: #ffffff;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  padding: 25px 20px;
+  text-align: center;
+}
+
+.card h2 {
+  font-size: 24px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 32px;
+  font-weight: bold;
+  color: #0056b3;
+  margin-bottom: 20px;
+}
+
+.price span {
+  font-size: 14px;
+  font-weight: normal;
+  color: #666;
+}
+
+.features {
+  list-style: none;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.features li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+  color: #444;
+  font-size: 15px;
+}
+
+.btn {
+  margin-top: auto;
+  padding: 12px;
+  background-color: #0056b3;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #004085;
+}
+
+/* Different Style for Smart Plan (Red) */
+.smart {
+  border-color: #d92632;
+  background-color: #fff5f5;
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #d92632;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+.smart h2 {
+  color: #d92632;
+}
+
+.smart .price {
+  color: #b31924;
+}
+
+.smart-btn {
+  background-color: #d92632;
+}
+
+.smart-btn:hover {
+  background-color: #b31924;
+}
+
+/* Stack cards on small mobile screens */
+@media (max-width: 700px) {
+  .container {
+    flex-direction: column;
+  }
+}
