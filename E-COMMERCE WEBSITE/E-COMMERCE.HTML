@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Store</title>
+    <link rel="stylesheet" href="E-COMMERCE.CSS">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo-area">
+                <h1 class="store-title">Basic Store</h1>
+            </div>
+            <ul class="nav-list">
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#order">Order Form</a></li>
+            </ul>
+        </div>
+
+        <div id="categories">
+            <h2 class="section-title">Product Categories</h2>
+            <ul class="category-list">
+                <li>Clothing</li>
+                <li>Footwear</li>
+                <li>Accessories</li>
+                <li>Home Items</li>
+                <li>Stationery</li>
+            </ul>
+        </div>
+
+        <div id="products">
+            <h2 class="section-title">Product Catalog</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div>
+                        <img src="WhatsApp Image 2027-01-01 at 9.11.28 PM.jpeg" alt="Classic T-Shirt" class="product-image">
+                        <span class="stock-tag">In Stock</span>
+                        <h3>Classic T-Shirt</h3>
+                        <p>Soft 100% cotton shirt available in blue, black, and white for daily wear.</p>
+                        <div class="size-row">
+                            <label for="tshirt-size">Size:</label>
+                            <select id="tshirt-size" name="tshirt-size">
+                                <option value="S">S</option>
+                                <option value="M" selected>M</option>
+                                <option value="L">L</option>
+                                <option value="XL">XL</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="price-row">
+                            <span class="price-tag">$12.00</span>
+                            <span class="old-price">$20.00</span>
+                        </div>
+                        <a href="#order" class="btn">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div>
+                        <img src="WhatsApp Image 2027-01-01 at 9.11.28 PM (1).jpeg" alt="Running Shoes" class="product-image">
+                        <span class="stock-tag">In Stock</span>
+                        <h3>Running Shoes</h3>
+                        <p>Lightweight athletic shoes with cushioned soles for everyday walking and running.</p>
+                        <div class="size-row">
+                            <label for="shoe-size">Size:</label>
+                            <select id="shoe-size" name="shoe-size">
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                                <option value="9" selected>9</option>
+                                <option value="10">10</option>
+                                <option value="11">11</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="price-row">
+                            <span class="price-tag">$35.00</span>
+                        </div>
+                        <a href="#order" class="btn">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div>
+                        <img src="WhatsApp Image 2027-01-01 at 9.11.28 PM (2).jpeg" alt="Canvas Backpack" class="product-image">
+                        <span class="stock-tag">In Stock</span>
+                        <h3>Canvas Backpack</h3>
+                        <p>Durable everyday bag suitable for school books, laptops, or short trips.</p>
+                    </div>
+                    <div>
+                        <div class="price-row">
+                            <span class="price-tag">$22.00</span>
+                            <span class="old-price">$28.00</span>
+                        </div>
+                        <a href="#order" class="btn">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div>
+                        <img src="WhatsApp Image 2027-01-01 at 9.11.28 PM (3).jpeg" alt="Ceramic Coffee Mug" class="product-image">
+                        <span class="stock-tag">In Stock</span>
+                        <h3>Ceramic Coffee Mug</h3>
+                        <p>Plain white 11 oz ceramic mug ideal for coffee, tea, or hot water.</p>
+                    </div>
+                    <div>
+                        <div class="price-row">
+                            <span class="price-tag">$8.50</span>
+                        </div>
+                        <a href="#order" class="btn">Order Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="order">
+            <h2 class="section-title">Contact and Order Form</h2>
+            <form class="order-form" action="#order" method="get">
+                <div class="form-group">
+                    <label for="customer-name">Full Name</label>
+                    <input type="text" id="customer-name" name="name" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="customer-email">Email Address</label>
+                    <input type="email" id="customer-email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="product-select">Product Name and Quantity</label>
+                    <input type="text" id="product-select" name="product" placeholder="Example: 2x Classic T-Shirt" required>
+                </div>
+                <div class="form-group">
+                    <label for="customer-note">Delivery Address or Notes</label>
+                    <textarea id="customer-note" name="notes" rows="3" placeholder="Enter your address or any notes"></textarea>
+                </div>
+                <button type="submit" class="btn">Submit Order Request</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
